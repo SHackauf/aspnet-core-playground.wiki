@@ -1,3 +1,36 @@
+# General
+* [.NET Foundation](http://dotnetfoundation.org/)
+* [NuGet](https://www.nuget.org)
+* [NuGet - Project Github](https://github.com/nuget/home)
+
+# Source Code
+## .NET Core
+* [.NET Core - Project Github](https://github.com/dotnet/core)
+* [.NET Core - Project Samples](https://github.com/Microsoft/dotnet-samples)
+* [.NET Core - Project Blog](https://blogs.msdn.microsoft.com/dotnet/)
+* [.NET Core - Project Documentation](https://docs.microsoft.com/de-de/dotnet/)
+* [.NET Core Framework - CoreFX - Project Github](https://github.com/dotnet/corefx)
+* [.NET Core Common Language Runtime - CoreCLR - Project Github](https://github.com/dotnet/coreCLR)
+* [.NET Core Tools - CoreCLI - Project Github](https://github.com/dotnet/cli)
+* [ASP.NET Core - Project Info Site](https://docs.microsoft.com/de-de/aspnet/core/)
+* [ASP.NET Core - Project Github](https://github.com/aspnet/home)
+* [ASP.NET Core - Project Blog](https://blogs.msdn.microsoft.com/webdev/)
+* [Roslyn - Project Github](https://github.com/dotnet/roslyn)
+* [Roslyn - Project Blog](https://blogs.msdn.microsoft.com/csharpfaq/tag/roslyn/)
+* [MSBuild - Project Github](https://github.com/microsoft/msbuild)
+
+## Libaries
+* [AutoMapper - Project web Site](http://automapper.org/)
+* [AutoMapper - Project Github](https://github.com/automapper/automapper)
+* [AutoMapper - Project NuGet](https://www.nuget.org/packages/AutoMapper)
+* [Entity Framework Core - Project Github](https://github.com/aspnet/EntityFrameworkCore)
+* [Entity Framework 6 - Project Github](https://github.com/aspnet/EntityFramework6)
+* [Entity Framework - Project Blog](https://blogs.msdn.microsoft.com/adonet/)
+* [Open XML SDK - Project Github](https://github.com/officedev/open-xml-sdk)
+* [Open XML SDK - Project Documentation](https://github.com/OfficeDev/office-content)
+* [Open XML SDK - Project Blog](http://openxmldeveloper.org/blog/b/openxmldeveloper/archive/2014/06/25/the-open-xml-sdk-is-now-open-source.aspx)
+* [XUnit - Project web Site](https://xunit.github.io/)
+* [XUnit - Project Github](https://github.com/xunit/xunit)
 # Tools
 ## IDE
 * [Visual Studio 2017](https://www.visualstudio.com/de/downloads/)
