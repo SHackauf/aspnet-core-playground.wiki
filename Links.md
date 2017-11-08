@@ -41,3 +41,8 @@
 * [Visual Studio 2017 - Extension - Funnel](https://marketplace.visualstudio.com/items?itemName=DimitriDering.Funnel)
 * [Visual Studio 2017 - Extension - Find in solution explorer](https://marketplace.visualstudio.com/items?itemName=SamHarwell.FindinSolutionExplorer)
 * [Visual Studio 2017 - Extension - XAML Styler](https://marketplace.visualstudio.com/items?itemName=NicoVermeir.XAMLStyler)
+# Documentations
+## ASP.NET CORE
+* [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
+## .NET
+* [.NET Native und Kompilierung](https://msdn.microsoft.com/de-de/library/dn807190(v=vs.110).aspx)
