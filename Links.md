@@ -2,9 +2,10 @@
 * [.NET Foundation](http://dotnetfoundation.org/)
 * [NuGet](https://www.nuget.org)
 * [NuGet - Project Github](https://github.com/nuget/home)
-
 # Source Code
 ## .NET Core
+* [.NET Core - Repository List](https://github.com/dotnet/core/blob/master/Documentation/core-repos.md)
+* [.NET Core - Readmap](https://github.com/dotnet/core/blob/master/roadmap.md)
 * [.NET Core - Project Github](https://github.com/dotnet/core)
 * [.NET Core - Project Samples](https://github.com/Microsoft/dotnet-samples)
 * [.NET Core - Project Blog](https://blogs.msdn.microsoft.com/dotnet/)
@@ -40,3 +41,5 @@
 * [Visual Studio 2017 - Extension - Funnel](https://marketplace.visualstudio.com/items?itemName=DimitriDering.Funnel)
 * [Visual Studio 2017 - Extension - Find in solution explorer](https://marketplace.visualstudio.com/items?itemName=SamHarwell.FindinSolutionExplorer)
 * [Visual Studio 2017 - Extension - XAML Styler](https://marketplace.visualstudio.com/items?itemName=NicoVermeir.XAMLStyler)
+# Documentations
+* [.NET Native und Kompilierung](https://msdn.microsoft.com/de-de/library/dn807190(v=vs.110).aspx)
