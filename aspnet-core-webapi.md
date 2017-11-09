@@ -68,7 +68,39 @@
 **Result: 404 NotFound**
 # Products
 ## GET
+### http://localhost:58266/api/customers/1/products/
+**Result: 200 Ok**
+`[
+    {
+        "id": 1,
+        "customerId": 1,
+        "name": "Product1"
+    },
+    {
+        "id": 2,
+        "customerId": 1,
+        "name": "Product2"
+    },
+    {
+        "id": 3,
+        "customerId": 1,
+        "name": "Product3"
+    }
+]`
+### http://localhost:58266/api/customers/1/products/1/
+**Result: 200 Ok**
+'{
+    "id": 1,
+    "customerId": 1,
+    "name": "Product1"
+}'
+
+**Result: 404 NotFound**
 ## HEAD
+### http://localhost:58266/api/customers/1/products/1/
+**Result: 200 Ok**
+
+**Result: 404 NotFound**
 ## POST
 ## PUT
 ## DEL
