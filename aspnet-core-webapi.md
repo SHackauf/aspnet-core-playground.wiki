@@ -37,7 +37,7 @@
     "name": "CustomerX"
 }`
 
-**Result: 200 Ok**
+**Result: 201 Created**
 `{
     "id": 4,
     "name": "CustomerX"
@@ -102,5 +102,43 @@
 
 **Result: 404 NotFound**
 ## POST
+### http://localhost:58266/api/customers/1/products/
+**Body:**
+`{
+    "id": 0,
+    "customerId": 1,
+    "name": "ProductX"
+}`
+
+**Result: 201 Created**
+`{
+    "id": 7,
+    "customerId": 1,
+    "name": "ProductX"
+}`
+
+**Result: 400 BadRequest**
 ## PUT
+### http://localhost:58266/api/customers/1/products/1/
+**Body:**
+`{
+    "id": 1,
+    "customerId": 1,
+    "name": "ProductChanged"
+}`
+
+**Result: 200 Ok**
+`{
+    "id": 1,
+    "customerId": 1,
+    "name": "ProductChanged"
+}`
+
+**Result: 400 BadRequest**
+
+**Result: 404 NotFound**
 ## DEL
+### http://localhost:58266/api/customers/1/products/1
+**Result: 204 NoContent**
+
+**Result: 404 NotFound**
