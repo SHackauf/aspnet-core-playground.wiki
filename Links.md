@@ -47,6 +47,9 @@
 ## ASP.NET CORE
 * [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
 * [Getting Start - MVC](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-mvc-app/)
+### Logger ###
 * [Logging](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?tabs=aspnetcore2x)
+* [What changed](https://stackify.com/asp-net-core-logging-what-changed/)
+* [Use correctly](https://stackify.com/net-core-loggerfactory-use-correctly/)
 ## .NET
 * [.NET Native und Kompilierung](https://msdn.microsoft.com/de-de/library/dn807190(v=vs.110).aspx)
