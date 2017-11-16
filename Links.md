@@ -44,7 +44,9 @@
 * [Visual Studio 2017 - Extension - Find in solution explorer](https://marketplace.visualstudio.com/items?itemName=SamHarwell.FindinSolutionExplorer)
 * [Visual Studio 2017 - Extension - XAML Styler](https://marketplace.visualstudio.com/items?itemName=NicoVermeir.XAMLStyler)
 ## Tools
-[Postman](https://www.getpostman.com/)
+* [Decompiler - JetBrains](https://www.jetbrains.com/decompiler/)
+* [Decompiler - Telerik](https://www.telerik.com/products/decompiler.aspx)
+* [Postman](https://www.getpostman.com/)
 # Documentations
 ## ASP.NET CORE
 * [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
