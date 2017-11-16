@@ -31,6 +31,7 @@
 * [Open XML SDK - Project Github](https://github.com/officedev/open-xml-sdk)
 * [Open XML SDK - Project Documentation](https://github.com/OfficeDev/office-content)
 * [Open XML SDK - Project Blog](http://openxmldeveloper.org/blog/b/openxmldeveloper/archive/2014/06/25/the-open-xml-sdk-is-now-open-source.aspx)
+* [Swagger](https://github.com/domaindrivendev/Swashbuckle.AspNetCore)
 * [XUnit - Project web Site](https://xunit.github.io/)
 * [XUnit - Project Github](https://github.com/xunit/xunit)
 # Tools
