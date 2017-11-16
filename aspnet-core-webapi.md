@@ -1,3 +1,5 @@
+# Swagger
+* http://localhost:58266/swagger/
 # Customers
 ## GET
 ### http://localhost:58266/api/v1/customers/
