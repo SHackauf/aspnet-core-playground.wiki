@@ -1,6 +1,6 @@
 # Customers
 ## GET
-### http://localhost:58266/api/customers/
+### http://localhost:58266/api/v1/customers/
 **Result: 200 Ok**
 `[
     {
@@ -16,7 +16,7 @@
         "name": "Customer3"
     }
 ]`
-### http://localhost:58266/api/customers/1/
+### http://localhost:58266/api/v1/customers/1/
 **Result: 200 Ok**
 `{
     "id": 1,
@@ -25,12 +25,12 @@
 
 **Result: 404 NotFound**
 ## HEAD
-### http://localhost:58266/api/customers/1/
+### http://localhost:58266/api/v1/customers/1/
 **Result: 200 Ok**
 
 **Result: 404 NotFound**
 ## POST
-### http://localhost:58266/api/customers/
+### http://localhost:58266/api/v1/customers/
 **Body:**
 `{
     "id": 0,
@@ -45,7 +45,7 @@
 
 **Result: 400 BadRequest**
 ## PUT
-### http://localhost:58266/api/customers/1/
+### http://localhost:58266/api/v1/customers/1/
 **Body:**
 `{
     "id": 1,
@@ -62,13 +62,13 @@
 
 **Result: 400 BadRequest**
 ## DEL
-### http://localhost:58266/api/customers/1/
+### http://localhost:58266/api/v1/customers/1/
 **Result: 204 NoContent**
 
 **Result: 404 NotFound**
 # Products
 ## GET
-### http://localhost:58266/api/customers/1/products/
+### http://localhost:58266/api/v1/customers/1/products/
 **Result: 200 Ok**
 `[
     {
@@ -87,7 +87,7 @@
         "name": "Product3"
     }
 ]`
-### http://localhost:58266/api/customers/1/products/1/
+### http://localhost:58266/api/v1/customers/1/products/1/
 **Result: 200 Ok**
 '{
     "id": 1,
@@ -97,12 +97,12 @@
 
 **Result: 404 NotFound**
 ## HEAD
-### http://localhost:58266/api/customers/1/products/1/
+### http://localhost:58266/api/v1/customers/1/products/1/
 **Result: 200 Ok**
 
 **Result: 404 NotFound**
 ## POST
-### http://localhost:58266/api/customers/1/products/
+### http://localhost:58266/api/v1/customers/1/products/
 **Body:**
 `{
     "id": 0,
@@ -119,7 +119,7 @@
 
 **Result: 400 BadRequest**
 ## PUT
-### http://localhost:58266/api/customers/1/products/1/
+### http://localhost:58266/api/v1/customers/1/products/1/
 **Body:**
 `{
     "id": 1,
@@ -138,7 +138,7 @@
 
 **Result: 404 NotFound**
 ## DEL
-### http://localhost:58266/api/customers/1/products/1
+### http://localhost:58266/api/v1/customers/1/products/1
 **Result: 204 NoContent**
 
 **Result: 404 NotFound**
