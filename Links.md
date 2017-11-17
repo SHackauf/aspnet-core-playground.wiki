@@ -63,4 +63,5 @@
 ## HTML/CSS/JS
 ### Bootstrap
 * [Bootstrap - Getting Start](http://holdirbootstrap.de/los-gehts/)
+* [Using Bootstrap In ASP.NET Core MVC](http://www.mytecbits.com/microsoft/dot-net/bootstrap-asp-net-core-mvc)
 * [How to Use Bootstrap 4 with ASP.NET Core](https://www.bootstrapdash.com/use-bootstrap-4-with-asp-net-core/)
