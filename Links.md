@@ -48,6 +48,7 @@
 * [Decompiler - JetBrains](https://www.jetbrains.com/decompiler/)
 * [Decompiler - Telerik](https://www.telerik.com/products/decompiler.aspx)
 * [Postman](https://www.getpostman.com/)
+* [Fiddler](https://www.telerik.com/fiddler)
 # Documentations
 ## ASP.NET CORE
 * [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
