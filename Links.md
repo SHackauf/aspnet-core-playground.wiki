@@ -58,6 +58,8 @@
 * [Use correctly](https://stackify.com/net-core-loggerfactory-use-correctly/)
 * [NLog](https://github.com/NLog/NLog)
 * [NLog.Exxtensions.Logging](https://github.com/NLog/NLog.Extensions.Logging)
+### Compression ###
+* [Compression Middleware](https://docs.microsoft.com/de-de/aspnet/core/performance/response-compression?tabs=aspnetcore2x)
 ## .NET
 * [.NET Native und Kompilierung](https://msdn.microsoft.com/de-de/library/dn807190(v=vs.110).aspx)
 ## HTML/CSS/JS
