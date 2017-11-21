@@ -21,7 +21,9 @@
 * [MSBuild - Project Github](https://github.com/microsoft/msbuild)
 
 ## Libaries
-* [AutoMapper - Project web Site](http://automapper.org/)
+* [AutoFac - Project web site](https://autofac.org/)
+* [AutoFac - Project Github](https://github.com/autofac/Autofac)
+* [AutoMapper - Project web site](http://automapper.org/)
 * [AutoMapper - Project Github](https://github.com/automapper/automapper)
 * [AutoMapper - Project NuGet](https://www.nuget.org/packages/AutoMapper)
 * [ASP.NET API Versioning](https://github.com/Microsoft/aspnet-api-versioning)
