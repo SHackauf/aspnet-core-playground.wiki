@@ -53,6 +53,8 @@
 ## ASP.NET CORE
 * [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
 * [Getting Start - MVC](https://docs.microsoft.com/de-de/aspnet/core/tutorials/first-mvc-app/)
+### Dependency injection ###
+* [dependency-injection](https://docs.microsoft.com/de-de/aspnet/core/fundamentals/dependency-injection)
 ### Logger ###
 * [Logging](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?tabs=aspnetcore2x)
 * [What changed](https://stackify.com/asp-net-core-logging-what-changed/)
