@@ -84,3 +84,8 @@
 * [Using Bootstrap In ASP.NET Core MVC](http://www.mytecbits.com/microsoft/dot-net/bootstrap-asp-net-core-mvc)
 * [Erstellen ansprechender, reaktionsfähiger Websites mit Bootstrap](https://docs.microsoft.com/de-de/aspnet/core/client-side/bootstrap)
 * [How to Use Bootstrap 4 with ASP.NET Core](https://www.bootstrapdash.com/use-bootstrap-4-with-asp-net-core/)
+## Entity Framework ##
+* [In-Memory](https://docs.microsoft.com/en-us/ef/core/providers/in-memory/)
+* [My SQL](https://docs.microsoft.com/en-us/ef/core/providers/mysql/)
+* [My SQL - Pomelo](https://docs.microsoft.com/en-us/ef/core/providers/pomelo/)
+* [My SQL - Pomelo - Start](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/blob/master/README.md#getting-started)
