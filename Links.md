@@ -85,6 +85,7 @@
 * [Erstellen ansprechender, reaktionsfähiger Websites mit Bootstrap](https://docs.microsoft.com/de-de/aspnet/core/client-side/bootstrap)
 * [How to Use Bootstrap 4 with ASP.NET Core](https://www.bootstrapdash.com/use-bootstrap-4-with-asp-net-core/)
 ## Entity Framework ##
+* [ASP.NET Core - Entity framework](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro)
 * [In-Memory](https://docs.microsoft.com/en-us/ef/core/providers/in-memory/)
 * [My SQL](https://docs.microsoft.com/en-us/ef/core/providers/mysql/)
 * [My SQL - Pomelo](https://docs.microsoft.com/en-us/ef/core/providers/pomelo/)
