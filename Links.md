@@ -53,6 +53,12 @@
 * [Decompiler - Telerik](https://www.telerik.com/products/decompiler.aspx)
 * [Postman](https://www.getpostman.com/)
 * [Fiddler](https://www.telerik.com/fiddler)
+## Databases
+* [Maria DB](https://mariadb.org/)
+* [My SQL](https://www.mysql.com/)
+* [SQL Server Express](https://www.microsoft.com/web/platform/database.aspx)
+* [Mongo DB](https://www.mongodb.com/)
+* [The Top 7 Free and Open Source Database Software Solutions](https://blog.capterra.com/free-database-software/)
 # Documentations
 ## ASP.NET CORE
 * [Getting Start](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
