@@ -90,3 +90,4 @@
 * [My SQL](https://docs.microsoft.com/en-us/ef/core/providers/mysql/)
 * [My SQL - Pomelo](https://docs.microsoft.com/en-us/ef/core/providers/pomelo/)
 * [My SQL - Pomelo - Start](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/blob/master/README.md#getting-started)
+* [Connection string - My SQL](https://www.connectionstrings.com/mysql/)
