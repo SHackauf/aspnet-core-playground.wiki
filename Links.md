@@ -27,6 +27,7 @@
 * [AutoMapper - Project web site](http://automapper.org/)
 * [AutoMapper - Project Github](https://github.com/automapper/automapper)
 * [AutoMapper - Project NuGet](https://www.nuget.org/packages/AutoMapper)
+* [AutoMapper - Docu](http://automapper.readthedocs.io/en/latest/Getting-started.html)
 * [ASP.NET API Versioning](https://github.com/Microsoft/aspnet-api-versioning)
 * [Bootstrap](https://getbootstrap.com/)
 * [Entity Framework Core - Project Github](https://github.com/aspnet/EntityFrameworkCore)
