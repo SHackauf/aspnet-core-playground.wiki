@@ -94,3 +94,5 @@
 * [Connection string - My SQL](https://www.connectionstrings.com/mysql/)
 ## XML ##
 * [Attributes](https://docs.microsoft.com/en-us/dotnet/standard/serialization/controlling-xml-serialization-using-attributes)
+## Async/Await ##
+* [Tip 3: Wrap events up in Task-returning APIs and await them](https://channel9.msdn.com/Series/Three-Essential-Tips-for-Async/Lucian03-TipsForAsyncThreadsAndDatabinding)
